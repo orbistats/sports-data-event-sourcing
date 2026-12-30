@@ -1,0 +1,6 @@
+{"cursor": 204, "messages": [
+  {"createdAt": "07.12.2026, 21:00:00", "data": {"orbistatsId": 9001, "dataType": "demo", "score": {"totalHomeScore": 0, "totalAwayScore": 0}}},
+  {"createdAt": "07.12.2026, 21:10:00", "data": {"orbistatsId": 9001, "dataType": "demo", "score": {"totalHomeScore": 1, "totalAwayScore": 0}}},
+  {"createdAt": "07.12.2026, 21:11:00", "data": {"orbistatsId": 9001, "dataType": "demo", "score": "", "markets": [{"providerMarket": "Match Winner", "open": true, "bets": [{"name": "Home", "price": "1.50"}]}]}},
+  {"createdAt": "07.12.2026, 21:12:00", "data": {"orbistatsId": 9001, "dataType": "demo", "score": {"totalHomeScore": 0, "totalAwayScore": 0}}}
+]}
